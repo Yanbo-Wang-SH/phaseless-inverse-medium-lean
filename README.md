@@ -1,5 +1,7 @@
 # phaseless-inverse-medium-lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25717403.svg)](https://doi.org/10.5281/zenodo.25717403)
+
 Lean 4 + Mathlib formalization accompanying the paper
 
 > **Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering**
@@ -135,6 +137,7 @@ or `V12` have no mathematical meaning.
 ## Citation
 
 If you use this code, please cite the paper (see `CITATION.cff`, or the "Cite this repository" button on GitHub).
+The code is archived on Zenodo: DOI [10.5281/zenodo.25717403](https://doi.org/10.5281/zenodo.25717403) (all versions; v1.0.0: [10.5281/zenodo.25717404](https://doi.org/10.5281/zenodo.25717404)).
 
 ## License
 
