@@ -1,0 +1,20 @@
+{
+  "title": "phaseless-inverse-medium-lean: Lean 4 formalization of \"Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering\"",
+  "upload_type": "software",
+  "description": "Lean 4 + Mathlib formalization of the results of the paper \"Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering\" by Y. Wang and D. Liao. The lower-bound term m^(-(s-t)/3) is proved from the Borsuk-Ulam theorem, which enters as an explicit hypothesis where it is used; it is the only hypothesis of this kind. The README lists the Lean theorem for each statement and the differences in formulation. No sorry; only the standard axioms propext, Classical.choice, Quot.sound.",
+  "creators": [
+    {
+      "name": "Wang, Yanbo"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "inverse medium problem",
+    "phaseless inverse scattering",
+    "logarithmic stability",
+    "finite measurements"
+  ]
+}

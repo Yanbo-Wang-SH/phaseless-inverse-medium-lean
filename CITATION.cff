@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "phaseless-inverse-medium-lean: Lean 4 formalization of 'Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering'"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yanbo
+    email: ybwang@fudan.edu.cn
+repository-code: "https://github.com/Yanbo-Wang-SH/phaseless-inverse-medium-lean"
+license: Apache-2.0
+version: "1.0.0"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - inverse medium problem
+  - phaseless inverse scattering
+  - inverse scattering
+  - stability estimates
+  - finite measurements
+preferred-citation:
+  type: article
+  title: "Optimal logarithmic stability and finite measurements in phaseless inverse medium scattering"
+  authors:
+    - family-names: Wang
+      given-names: Yanbo
+    - family-names: Liao
+      given-names: Dan
+  year: 2026
